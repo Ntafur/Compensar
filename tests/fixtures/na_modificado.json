@@ -1,0 +1,65 @@
+{
+  "numDocumentoIdObligado": "860035992",
+  "numFactura": "11323405",
+  "tipoNota": null,
+  "numNota": null,
+  "usuarios": [
+    {
+      "tipoDocumentoIdentificacion": "CC",
+      "numDocumentoIdentificacion": "1072705655",
+      "tipoUsuario": "02",
+      "fechaNacimiento": "1990-01-01",
+      "codSexo": "M",
+      "codPaisResidencia": "170",
+      "codMunicipioResidencia": "11001",
+      "codZonaTerritorialResidencia": "02",
+      "incapacidad": "NO",
+      "consecutivo": 1,
+      "codPaisOrigen": "170",
+      "servicios": {
+        "consultas": [
+          {
+            "codPrestador": "110010911101",
+            "fechaInicioAtencion": "2025-04-10 16:17",
+            "numAutorizacion": "269154853376",
+            "codConsulta": "890201",
+            "modalidadGrupoServicioTecSal": "01",
+            "grupoServicios": "01",
+            "codServicio": 334,
+            "finalidadTecnologiaSalud": "15",
+            "causaMotivoAtencion": "38",
+            "codDiagnosticoPrincipal": "Z000",
+            "tipoDiagnosticoPrincipal": "01",
+            "tipoDocumentoIdentificacion": "CC",
+            "numDocumentoIdentificacion": "1072705655",
+            "vrServicio": 50000,
+            "conceptoRecaudo": "05",
+            "valorPagoModerador": 0,
+            "numFEVPagoModerador": null,
+            "consecutivo": 1
+          }
+        ],
+        "otrosServicios": [
+          {
+            "codPrestador": "110010911101",
+            "numAutorizacion": "OS22815",
+            "idMIPRES": null,
+            "fechaSuministroTecnologia": "2025-04-10 16:17",
+            "tipoOS": "02",
+            "codTecnologiaSalud": "248013",
+            "nomTecnologiaSalud": "JERINGA DESECHABLE * 50CC",
+            "cantidadOS": 4,
+            "tipoDocumentoIdentificacion": "CC",
+            "numDocumentoIdentificacion": "1072705655",
+            "vrUnitOS": 0,
+            "vrServicio": 0,
+            "conceptoRecaudo": "05",
+            "valorPagoModerador": 0,
+            "numFEVPagoModerador": null,
+            "consecutivo": 263
+          }
+        ]
+      }
+    }
+  ]
+}

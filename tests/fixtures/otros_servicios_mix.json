@@ -1,0 +1,81 @@
+{
+  "numDocumentoIdObligado": "860035992",
+  "numFactura": "99999001",
+  "tipoNota": null,
+  "numNota": null,
+  "usuarios": [
+    {
+      "tipoDocumentoIdentificacion": "CC",
+      "numDocumentoIdentificacion": "1072705655",
+      "consecutivo": 1,
+      "servicios": {
+        "otrosServicios": [
+          {
+            "tipoOS": "01",
+            "codTecnologiaSalud": "248013",
+            "nomTecnologiaSalud": "CAT.IV DE SEGURIDAD 20G * 1 1/4",
+            "cantidadOS": 1,
+            "consecutivo": 1
+          },
+          {
+            "tipoOS": "02",
+            "codTecnologiaSalud": "248013",
+            "nomTecnologiaSalud": "JERINGA DESECHABLE * 50CC",
+            "cantidadOS": 4,
+            "consecutivo": 2
+          },
+          {
+            "tipoOS": "03",
+            "codTecnologiaSalud": "5DSA01",
+            "nomTecnologiaSalud": "DERECHOS DE SALA DE OBSERVACION EN URGENCIAS COMPLEJIDAD ALT",
+            "cantidadOS": 1,
+            "consecutivo": 3
+          },
+          {
+            "tipoOS": "05",
+            "codTecnologiaSalud": "ABC123",
+            "nomTecnologiaSalud": "TRASLADO ASISTENCIAL BASICO",
+            "cantidadOS": 1,
+            "consecutivo": 4
+          },
+          {
+            "tipoOS": "02",
+            "codTecnologiaSalud": "ZZZ000",
+            "nomTecnologiaSalud": null,
+            "cantidadOS": 1,
+            "consecutivo": 5
+          },
+          {
+            "tipoOS": "07",
+            "codTecnologiaSalud": "NOOS01",
+            "cantidadOS": 1,
+            "consecutivo": 6
+          },
+          {
+            "tipoOS": "01",
+            "codTecnologiaSalud": "248099",
+            "nomTecnologiaSalud": "INSUMO QUE DEBE CONSERVAR EL NOMBRE",
+            "cantidadOS": 2,
+            "consecutivo": 7
+          }
+        ]
+      }
+    },
+    {
+      "tipoDocumentoIdentificacion": "CC",
+      "numDocumentoIdentificacion": "52620993",
+      "consecutivo": 2,
+      "servicios": {
+        "otrosServicios": [
+          {
+            "tipoOS": "03",
+            "codTecnologiaSalud": "5DSA02",
+            "nomTecnologiaSalud": "SEGUNDO USUARIO - DEBE QUEDAR NULL",
+            "cantidadOS": 1,
+            "consecutivo": 1
+          }
+        ]
+      }
+    }
+  ]
+}
